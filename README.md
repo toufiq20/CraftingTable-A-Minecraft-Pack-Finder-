@@ -1,6 +1,6 @@
-Crafting Table is a free desktop app for building Minecraft modpacks fast. Drop in your own .jar files, browse and add mods straight from Modrinth, and Crafting Table auto-resolves required dependencies for you. Pick texture packs alongside your mods, then export a ready-to-use .mrpack, a .zip, or send everything directly into your TLauncher/vanilla mods folder — no manual dragging, no missing dependencies, no guesswork.
+**Crafting Table** is a free desktop app for building Minecraft modpacks fast. Drop in your own .jar files, browse and add mods straight from Modrinth, and Crafting Table auto-resolves required dependencies for you. Pick texture packs alongside your mods, then export a ready-to-use .mrpack, a .zip, or send everything directly into your TLauncher/vanilla mods folder — no manual dragging, no missing dependencies, no guesswork.
 
-CRAFTING TABLE - MODPACK BUILDER
+**CRAFTING TABLE - MODPACK BUILDER**
 
 Building a Minecraft modpack usually means bouncing between a dozen browser tabs, downloading files one at a time, and hoping you didn't forget a dependency. Crafting Table puts the whole workflow in one place.
 
@@ -11,3 +11,10 @@ Building a Minecraft modpack usually means bouncing between a dozen browser tabs
 6. Export your way — build a standard .mrpack for launchers that support it, a plain .zip, individual .jars, or send mods directly into your mods folder with one click.
 7. Make it yours — five color themes and five Minecraft-flavored backgrounds (Grid, Overworld, Nether, The End, Deepslate Ore).
 8. Runs locally — everything happens on your machine; nothing you add is uploaded anywhere.
+
+| Feature | Supported |
+|---|---|
+| Fabric | ✅ |
+| Forge | ✅ |
+| Neoforge | ✅ |
+| Quilt | ✅ |
