@@ -8,14 +8,34 @@
 ## ***CRAFTING TABLE - MODPACK BUILDER***
 Building a Minecraft modpack usually means bouncing between a dozen browser tabs, downloading files one at a time, and hoping you didn't forget a dependency. *Crafting Table puts the whole workflow in one place.*
 
-## ***FEATURES***
-1. Upload your own mods — drag and drop `.jar` files straight in.
-2. Browse Modrinth — search or discover mods by popularity, filtered to your chosen Minecraft version and loader (Fabric, Forge, Quilt, NeoForge), with compatibility checked automatically.
-3. Automatic dependency resolution — add a mod and Crafting Table pulls in everything it requires, recursively, so you never ship a broken pack.
-4. Texture Packs — browse and add resource packs from Modrinth right alongside your mods, and export them together in one zip (mods and textures kept in their own folders).
-5. Export your way — build a standard `.mrpack` for launchers that support it, a plain  `.zip`, individual `.jar`, or send mods directly into your mods folder with one click.
-6. Make it yours — five color themes and five Minecraft-flavored backgrounds (Grid, Overworld, Nether, The End, Deepslate Ore).
-7. Runs locally — everything happens on your machine; nothing you add is uploaded anywhere.
+## ✨***FEATURES***
+
+**Mods**
+1. Drag-and-drop your own .jar files, or search and browse Modrinth directly in the app
+2. Filter by Minecraft version and mod loader (Fabric, Forge, Quilt, NeoForge)
+3. Compatibility badges show whether a mod matches your selected version/loader
+4. Required dependencies are resolved and added automatically, recursively
+5. "Discover" button surfaces popular mods you haven't added yet
+
+**Texture Packs**
+1. Browse and add resource packs from Modrinth alongside your mods
+2. Export mods and textures together in one zip, kept in separate mods/ and resourcepacks/ folders — or export texture packs on their own
+
+**Export options**
+1. `.mrpack` export for launchers that support the Modrinth pack format
+2. `.zip` export of everything in your tray
+3. Jar-only download for small packs (under 3 mods)
+4. Send mods straight into your TLauncher/vanilla mods folder with one click — no manual dragging
+5. Optional native save dialog so you choose exactly where files go
+
+**Customization**
+1. 5 color themes (Amber Forge, Emerald, Crimson, Violet, Daylight)
+2. 5 backgrounds, including Minecraft-flavored patterns: Overworld, Nether, The End, and Deepslate Ore, alongside the classic Grid
+
+*Other*
+1. Everything runs locally — nothing you add is uploaded anywhere
+2. Confirmation dialog before any download so you always see what's about to be included
+3. About panel with credits, right on the left side of the app
 
 ## ***Preview***
 ![HomeScreen](HomeScreen.png)
