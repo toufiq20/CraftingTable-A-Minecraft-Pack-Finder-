@@ -48,3 +48,10 @@ Building a Minecraft modpack usually means bouncing between a dozen browser tabs
 | Neoforge | ✅ |
 | Quilt | ✅ |
 
+## ***How to install***
+`.rar` -> Extract and run CraftingTable vX.X.X.exe
+
+`.exe` -> Run directly CraftingTable vX.X.X.exe
+
+## ***Note***
+An active internet connection is required to download the mods
