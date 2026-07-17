@@ -13,8 +13,11 @@ Building a Minecraft modpack usually means bouncing between a dozen browser tabs
 6. Make it yours — five color themes and five Minecraft-flavored backgrounds (Grid, Overworld, Nether, The End, Deepslate Ore).
 7. Runs locally — everything happens on your machine; nothing you add is uploaded anywhere.
 
+## ***Preview***
+![HomeScreen](HomeScreen.png)
+![ModsScreen](ModsScreen.png)
 
-| Loaders | Supported |
+| Loaders | Supported? |
 |---|---|
 | Fabric | ✅ |
 | Forge | ✅ |
